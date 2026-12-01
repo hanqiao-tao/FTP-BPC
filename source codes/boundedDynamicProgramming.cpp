@@ -722,7 +722,7 @@ void bdp(int version)
     if (!version) 
     {
         computePotentiallyDominate();
-        dectectDominanceIsomorphism();
+        //dectectDominanceIsomorphism();
     }
     BDPInit(version);
     int i, step, numEligible, pass;
