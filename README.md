@@ -49,7 +49,7 @@ This repository implements a branch-price-and-cut (BPC) algorithm for exactly so
 Full computational results for all test instances are documented in the Excel file "FTP results.xlsx".
 
 ## Reference
-[1] Tao, H., et al. (2026). Planning the Flight Tests of Newly Developed Aircraft (to be submitted). 
+[1] Tao, H., et al. (2026). Planning the Flight Tests of Newly Developed Aircraft (submitted to IJOC, major revision). 
 
 [2] Álvarez-Miranda, E., Pereira, J., & Vilà, M. (2023). Analysis of the simple assembly line balancing problem complexity. Computers & Operations Research, 159, 106323.
 
